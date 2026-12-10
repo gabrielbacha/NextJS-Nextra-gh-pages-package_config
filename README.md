@@ -1,5 +1,6 @@
 1. Copy next.config.js
-    a. Update assetPrefix to REPO_NAME
+    a. In `assetPrefix`, replace `$REPO` with your repository name
+    b. Delete the `titleSuffix: titleSuffix,` line (it is not defined, so the build fails)
 2. Copy .github directory
 3. Run code
 ```
